@@ -1,0 +1,77 @@
+// Variables de colores para spa
+$rosa-principal: #c970a0;
+$rosa-oscuro: #ee278b;
+$lila: #e6c6ff;
+$fondo-claro: #fff5f9;
+
+.cabecera {
+  text-align: center;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, $rosa-principal, $lila);
+  color: white;
+  
+  h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+  
+  p {
+    font-size: 1rem;
+    opacity: 0.9;
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.5;
+  }
+}
+
+.acordion {
+  padding: 15px;
+  background: $fondo-claro;
+  
+  ion-accordion {
+    margin-bottom: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 2px 8px rgba($rosa-oscuro, 0.1);
+    
+    ion-item {
+      --background: #fff;
+      --color: $rosa-oscuro;
+      font-weight: 500;
+      
+      ion-icon {
+        color: $rosa-principal;
+        margin-right: 10px;
+      }
+    }
+  }
+}
+
+.ion-padding {
+  padding: 16px;
+  background: $fondo-claro;
+  color: #666;
+  line-height: 1.6;
+  border-top: 1px solid rgba($rosa-principal, 0.2);
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .cabecera {
+    padding: 20px 15px;
+    
+    h2 {
+      font-size: 1.5rem;
+    }
+    
+    p {
+      font-size: 0.9rem;
+    }
+  }
+  
+  .acordion {
+    padding: 10px;
+  }
+}

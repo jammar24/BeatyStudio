@@ -1,0 +1,30 @@
+[
+    {
+        "Categoria": "Cabello",
+        "subcategoria":
+        [
+            "Corte y Peinado",
+            "Color y Química ",
+            "Tratamientos Capilares "
+        ]
+    },
+    {
+        "Categoria": "Cejas y Mirada",
+        "subcategoria":
+        [
+            "Diseño y Depilación de Cejas",
+            "Servicios Avanzados ",
+            "Pestañas "
+        ]
+    },
+    {
+        "Categoria": "Manos y Estética",
+        "subcategoria":
+        [
+            "Manicura y Pedicura",
+            "Depilación General ",
+            "Maquillaje"
+        ]
+    }
+]
+

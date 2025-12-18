@@ -1,0 +1,103 @@
+<app-header-global></app-header-global>
+
+<ion-content [fullscreen]="true">
+  <section class="horarios-section">
+    <div class="hero-header">
+      <h1 class="titulo-principal">
+        <ion-icon name="time-outline"></ion-icon>
+        Horarios de Atención
+      </h1>
+      <p class="subtitulo">Visítanos en nuestro spa y disfruta de nuestros servicios</p>
+    </div>
+
+    <div class="contenedor-horarios">
+      <!-- Horarios -->
+      <div class="card-horarios">
+        <div class="card-header">
+          <ion-icon name="calendar-outline"></ion-icon>
+          <h2>Nuestros Horarios</h2>
+        </div>
+        <div class="tabla-horarios">
+          <table>
+            <thead>
+              <tr>
+                <th>Día</th>
+                <th>Horario</th>
+                <th>Estado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="dia-activo">
+                <td>Lunes - Viernes</td>
+                <td>09:00 – 20:00</td>
+                <td><span class="badge abierto">Abierto</span></td>
+              </tr>
+              <tr class="dia-activo">
+                <td>Sábado</td>
+                <td>10:00 – 18:00</td>
+                <td><span class="badge abierto">Abierto</span></td>
+              </tr>
+              <tr class="dia-cerrado">
+                <td>Domingo</td>
+                <td>--:-- – --:--</td>
+                <td><span class="badge cerrado">Cerrado</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card-footer">
+          <p><ion-icon name="information-circle-outline"></ion-icon> Horario extendido viernes hasta las 21:00</p>
+        </div>
+      </div>
+
+      <!-- Ubicación -->
+      <div class="card-ubicacion">
+        <div class="card-header">
+          <ion-icon name="location-outline"></ion-icon>
+          <h2>Nuestra Ubicación</h2>
+        </div>
+        <div class="mapa-container">
+          <iframe
+            src="https://www.google.com/maps/search/CAYAMBE+NAILS+SPA/@0.0426578,-78.1438422,16z?entry=s&sa=X&ved=1t%3A199789"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Ubicación del Spa">
+          </iframe>
+        </div>
+        <div class="info-ubicacion">
+          <div class="info-item">
+            <ion-icon name="navigate-outline"></ion-icon>
+            <div>
+              <h4>Dirección</h4>
+              <p>Calle Principal #123, Ciudad</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <ion-icon name="call-outline"></ion-icon>
+            <div>
+              <h4>Teléfono</h4>
+              <p>+123 456 7890</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contacto rápido -->
+    <div class="contacto-rapido">
+      <h3><ion-icon name="chatbubble-ellipses-outline"></ion-icon> ¿Necesitas ayuda?</h3>
+      <div class="botones-contacto">
+        <a href="tel:+1234567890" class="btn-contacto llamar">
+          <ion-icon name="call-outline"></ion-icon>
+          Llamar ahora
+        </a>
+        <a href="https://wa.me/1234567890" target="_blank" class="btn-contacto whatsapp">
+          <ion-icon name="logo-whatsapp"></ion-icon>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+</ion-content>
+
+<app-footer-global></app-footer-global>
+

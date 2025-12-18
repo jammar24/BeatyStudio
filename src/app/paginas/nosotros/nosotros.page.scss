@@ -1,0 +1,239 @@
+// Variables spa
+$rosa-spa: #f8b4d8;
+$rosa-oscuro: #d67ba8;
+$lila-spa: #e6c6ff;
+$dorado: #c86c92;
+$blanco: #ffffff2a;
+$texto-oscuro: #724a5e;
+
+.fondo-spa {
+  --ion-background-color: linear-gradient(135deg, #fff5f9 0%, #f9f0ff 100%);
+}
+
+.container-spa {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.spa-split {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  margin-top: 20px;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+.spa-imagen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .imagen-principal {
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(214, 123, 168, 0.2);
+    border: 3px solid $rosa-spa;
+
+    .img-spa {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+      &:hover { transform: scale(1.03); }
+    }
+  }
+}
+
+.miniaturas-spa {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+
+  .miniatura-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid $rosa-oscuro;
+    background: $blanco;
+    color: $rosa-oscuro;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+    ion-icon {
+      font-size: 24px;
+    }
+
+    &:hover {
+      background: linear-gradient(135deg, $rosa-spa, $lila-spa);
+      color: $blanco;
+      border-color: transparent;
+      transform: translateY(-5px) scale(1.1);
+    }
+
+    &.activa {
+      background: $rosa-oscuro;
+      color: $blanco;
+      border-color: $rosa-oscuro;
+      box-shadow: 0 0 0 3px rgba(214, 123, 168, 0.3);
+    }
+  }
+}
+
+.spa-historia {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.titulo-spa {
+  text-align: center;
+  margin-bottom: 20px;
+
+  h1 {
+    color: $rosa-oscuro;
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+  }
+
+  .subtitulo {
+    color: $texto-oscuro;
+    font-size: 18px;
+    margin-top: 10px;
+    font-style: italic;
+  }
+}
+
+.historia-contenido {
+  background: $blanco;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(214, 123, 168, 0.1);
+}
+
+.parrafo-spa {
+  font-size: 16px;
+  line-height: 1.8;
+  color: $texto-oscuro;
+  margin-bottom: 20px;
+  text-align: justify;
+
+  strong {
+    color: $rosa-oscuro;
+  }
+}
+
+.valores-spa {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 25px;
+
+  .valor-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    .icono-valor {
+      color: $rosa-spa;
+      font-size: 22px;
+    }
+
+    span {
+      color: $texto-oscuro;
+      font-weight: 600;
+      font-size: 16px;
+    }
+  }
+}
+
+.filosofia-container {
+  background: linear-gradient(135deg, $rosa-spa, $lila-spa);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(214, 123, 168, 0.2);
+}
+
+.titulo-seccion h2 {
+  color: $blanco;
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0 0 20px 0;
+}
+
+.filosofia-texto {
+  margin: 25px 0;
+
+  .cita-filosofia {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: $blanco;
+    margin: 10px 0;
+    line-height: 1.4;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+
+    &:nth-child(2) { color: #ffeb3b; }
+  }
+}
+
+.btn-spa {
+  --background: $blanco;
+  --background-hover: darken($blanco, 10%);
+  --color: $rosa-oscuro;
+  --border-radius: 25px;
+  --padding-top: 18px;
+  --padding-bottom: 18px;
+  font-weight: 700;
+  font-size: 16px;
+  margin-top: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+
+  &:hover {
+    --background: darken($blanco, 5%);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+  }
+
+  ion-icon {
+    color: $rosa-oscuro;
+    margin-right: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container-spa { padding: 15px; }
+  .spa-imagen .imagen-principal { height: 350px; }
+  .titulo-spa h1 { font-size: 26px; }
+  .cita-filosofia { font-size: 20px; }
+  .miniaturas-spa .miniatura-btn {
+    width: 50px;
+    height: 50px;
+    ion-icon { font-size: 20px; }
+  }
+}
+
+@media (max-width: 480px) {
+  .spa-imagen .imagen-principal { height: 280px; }
+  .titulo-spa h1 { font-size: 22px; }
+  .cita-filosofia { font-size: 18px; }
+  .filosofia-container { padding: 20px 15px; }
+  .historia-contenido { padding: 20px; }
+}
+

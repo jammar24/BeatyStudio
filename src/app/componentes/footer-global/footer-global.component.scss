@@ -1,0 +1,57 @@
+/* ====== FOOTER GENERAL ====== */
+.footer {
+  background-color: rgba(108, 40, 91, 0.349); /* color de fondo */
+  padding: 20px 10px;
+  border-top: 1px solid #0000002f;
+}
+
+/* ====== BLOQUE DE REDES ====== */
+.redes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px; /* separación entre íconos */
+  margin-bottom: 20px;
+}
+
+.redes ion-icon {
+  font-size: 32px;
+  color: rgb(68, 17, 48);
+  cursor: pointer;
+
+  &:hover {
+    color: #851961; /* color al pasar el mouse */
+  }
+}
+
+/* ====== BLOQUE DE MENÚ ====== */
+.menu {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 60px; /* separación entre enlaces en computadora */
+}
+
+.menu a {
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+    color: rgb(145, 74, 106);
+  }
+}
+
+/* ====== RESPONSIVE PARA TELÉFONO ====== */
+@media screen and (max-width: 600px) {
+  .redes {
+    gap: 25px; /* menos separación en móvil */
+  }
+
+  .menu {
+    flex-direction: column; /* enlaces apilados */
+    gap: 12px; /* separación vertical */
+    text-align: center;
+  }
+}

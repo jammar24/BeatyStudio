@@ -1,0 +1,20 @@
+
+<ion-header>
+  <ion-toolbar class ="header-toolbar">
+    <div class="header-content">
+      <div class="Logo-titulo" (click)="irprincipal()">
+        <img class="Logo" src="assets/img/logo.png">
+      </div>
+<div class="search-wrapper">
+  <div class="search-car-group">
+    <ion-searchbar 
+      placeholder="Buscar diseño" 
+      (ionInput)="filtrar($event)" 
+      class="search-header">
+    </ion-searchbar>
+  </div>
+</div>
+
+    </div>
+  </ion-toolbar>
+</ion-header>

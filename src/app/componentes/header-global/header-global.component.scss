@@ -1,0 +1,126 @@
+/* LOGO */
+.Logo {
+  width: 100px;   /* tamaño base para móviles */
+  height: auto;
+  border-radius: 8px;
+
+  @media (min-width: 768px) {
+    width: 350px; /* tablets */
+  }
+
+  @media (min-width: 1024px) {
+    width: 150px; /* pantallas grandes */
+    height: 120px;
+  }
+}
+
+/* HEADER */
+ion-header,
+ion-toolbar {
+  --background: #e3347a41;
+  box-shadow: none;
+  border-bottom: none;
+}
+
+
+
+/* CONTENIDO DEL HEADER */
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  width: 100%;
+  gap: 1rem;
+
+  @media (max-width: 600px) {
+    flex-direction: column; /* apila en móvil */
+    gap: 0.8rem;
+    padding: 1rem 0;
+  }
+
+  @media (min-width: 1024px) {
+    flex-direction: row; /* fila en escritorio */
+    gap: 2rem;
+  }
+}
+
+/* BUSCADOR + CARRITO */
+.search-wrapper {
+  flex: 1;
+  max-width: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 99px; 
+}
+
+.search-car-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+
+  @media (min-width: 1024px) {
+    justify-content: flex-end;
+  }
+}
+
+/* BUSCADOR */
+.search-header {
+  --background: #55535234;
+  --placeholder-color: #000000;
+  --icon-color: #000000;
+  border-radius: 9999px; /* pill style */
+  box-shadow: none;
+  font-size: 3rem;
+  font-weight: 500;
+  width: 100%;
+  max-width: 400px;
+  flex-grow: 1;
+  color: rgb(0, 0, 0);
+
+  @media (max-width: 600px) {
+    font-size: 0.9rem;
+    max-width: 100%;
+  }
+}
+
+ion-searchbar::part(input) {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0.6rem 1rem;
+}
+
+ion-searchbar::part(icon) {
+  color: #000000 !important;
+}
+
+/* CARRITO */
+.car {
+  font-size: 1.5rem;
+  color: #000000;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 0.5rem;
+  width: auto; // ← elimina el ancho fijo
+
+  @media (max-width: 600px) {
+    font-size: 1.3rem;
+  }
+}
+
+.search-car-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 600px; // ← límite para que no se extienda demasiado
+
+  @media (min-width: 1024px) {
+    justify-content: center; // ← centrado en pantallas grandes
+  }
+}

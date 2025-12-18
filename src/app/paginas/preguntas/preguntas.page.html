@@ -1,0 +1,73 @@
+<app-header-global></app-header-global>
+
+<ion-content [fullscreen]="true">
+  <!-- Cabecera simple -->
+  <section class="cabecera">
+    <h2>¿TIENES DUDAS?</h2>
+    <p>Encuentra respuestas sobre nuestros servicios de uñas, cabello y cejas</p>
+  </section>
+
+  <!-- Acordeón simple -->
+  <ion-accordion-group expand="inset" class="acordion">
+    <!-- Uñas -->
+    <ion-accordion>
+      <ion-item slot="header" color="light">
+        <ion-icon name="hand-right-outline"></ion-icon>
+        <ion-label>¿Qué servicios de uñas ofrecen?</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">
+        Ofrecemos manicura, pedicura, uñas acrílicas, gel y semipermanente. Duración aproximada: 1 hora.
+      </div>
+    </ion-accordion>
+
+    <!-- Cabello -->
+    <ion-accordion>
+      <ion-item slot="header" color="light">
+        <ion-icon name="cut-outline"></ion-icon>
+        <ion-label>¿Hacen tratamientos capilares?</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">
+        Sí, ofrecemos cortes, tintes, keratina, alisados y tratamientos de hidratación.
+      </div>
+    </ion-accordion>
+
+    <!-- Cejas -->
+    <ion-accordion>
+      <ion-item slot="header" color="light">
+        <ion-icon name="eye-outline"></ion-icon>
+        <ion-label>¿Qué servicios tienen para cejas?</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">
+        Perfilado, tinte, laminado y diseño personalizado según tu rostro.
+      </div>
+    </ion-accordion>
+
+    <!-- Horarios -->
+    <ion-accordion>
+      <ion-item slot="header" color="light">
+        <ion-icon name="time-outline"></ion-icon>
+        <ion-label>¿Cuáles son sus horarios?</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">
+        Lunes a Viernes: 9:00 AM - 7:00 PM<br>
+        Sábados: 9:00 AM - 5:00 PM<br>
+        Domingos: 10:00 AM - 3:00 PM
+      </div>
+    </ion-accordion>
+
+    <!-- Reservas -->
+    <ion-accordion>
+      <ion-item slot="header" color="light">
+        <ion-icon name="calendar-outline"></ion-icon>
+        <ion-label>¿Cómo puedo reservar?</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">
+        Por teléfono: 123-456-7890<br>
+        WhatsApp: +1 234 567 890<br>
+        O visitándonos en el local
+      </div>
+    </ion-accordion>
+  </ion-accordion-group>
+</ion-content>
+
+<app-footer-global></app-footer-global>

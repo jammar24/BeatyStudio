@@ -1,0 +1,97 @@
+<app-header-global></app-header-global>
+
+<ion-content class="fondo-spa">
+  <div class="container-spa">
+    
+    <!-- Sección Principal -->
+    <div class="spa-split">
+      
+      <!-- Imagen del spa -->
+      <div class="spa-imagen">
+        <div class="imagen-principal">
+          <img [src]="imagenActual" alt="" class="img-spa" />
+        </div>
+        
+        <!-- Miniaturas -->
+        <div class="miniaturas-spa">
+          <button class="miniatura-btn" 
+                  (mouseover)="cambiarImagen('src/assets/img/vp1.jpg')"
+                  [class.activa]="imagenActual === 'src/assets/img/vp1.jpg'">
+            <ion-icon name="sparkles-outline"></ion-icon>
+          </button>
+          <button class="miniatura-btn" 
+                  (mouseover)="cambiarImagen('src/assets/img/p1.jpg')"
+                  [class.activa]="imagenActual === 'src/assets/spa/salon2.jpg'">
+            <ion-icon name="cut-outline"></ion-icon>
+          </button>
+          <button class="miniatura-btn" 
+                  (mouseover)="cambiarImagen('src/assets/img/u6.jpg')"
+                  [class.activa]="imagenActual === 'src/assets/img/l1.jpg'">
+            <ion-icon name="hand-right-outline"></ion-icon>
+          </button>
+          <button class="miniatura-btn" 
+                  (mouseover)="cambiarImagen('src/assets/img/l1.jpg')"
+                  [class.activa]="imagenActual === 'src/assets/img/u6.jpg'">
+            <ion-icon name="eye-outline"></ion-icon>
+          </button>
+        </div>
+      </div>
+
+      <!-- Nuestra Historia -->
+      <div class="spa-historia">
+        
+        <!-- Título elegante -->
+        <div class="titulo-spa">
+          <h1> Nuestro Centro </h1>
+          <p class="subtitulo">Donde la belleza se encuentra con el bienestar</p>
+        </div>
+        
+        <!-- Historia -->
+        <div class="historia-contenido">
+          <p class="parrafo-spa">
+            <strong>Beauty Studio by Dejaneira</strong> nació en 2017 del sueño de Dejaneira Masias, 
+            una apasionada esteticista que quería crear un espacio donde cada cliente 
+            se sintiera especial y renovado. Comenzó como un pequeño local dedicado 
+            únicamente a uñas, pero la excelencia en el servicio y la atención 
+            personalizada hicieron que rápidamente creciera.
+          </p>
+          
+          <p class="parrafo-spa">
+            Hoy somos un <strong>spa integral de belleza</strong> especializado en uñas, 
+            cabello y cejas, donde combinamos técnicas tradicionales con las últimas 
+            tendencias. Cada tratamiento es diseñado pensando en realzar tu belleza 
+            natural y brindarte una experiencia única de relajación y cuidado personal.
+          </p>
+          
+          <div class="valores-spa">
+            <div class="valor-item">
+              <ion-icon name="checkmark-circle" class="icono-valor"></ion-icon>
+              <span>Calidad profesional</span>
+            </div>
+            <div class="valor-item">
+              <ion-icon name="checkmark-circle" class="icono-valor"></ion-icon>
+              <span>Higiene certificada</span>
+            </div>
+            <div class="valor-item">
+              <ion-icon name="checkmark-circle" class="icono-valor"></ion-icon>
+              <span>Productos premium</span>
+            </div>
+          </div>
+        </div>
+
+
+          <!-- Botón CTA -->
+          <ion-button 
+            expand="block" 
+            routerLink="/servicios" 
+            class="btn-spa">
+            <ion-icon name="calendar-outline" slot="start"></ion-icon>
+            Reservar mi experiencia
+          </ion-button>
+        </div>
+      </div>
+    </div>
+  
+
+  <app-footer-global></app-footer-global>
+</ion-content>

@@ -1,0 +1,225 @@
+[
+  {
+    "id": 1,
+    "titulo": "Uñas almendra clasica",
+    "precio": 12,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u1.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+  {
+    "id": 2,
+    "titulo": "Uñas otoño",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u2.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+  {
+    "id": 3,
+    "titulo": "CUñas boda chic",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u3.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+
+  },
+  {
+    "id": 4,
+    "titulo": "Uñas glamour",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u4.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+ {
+    "id": 5,
+    "titulo": "Uñas almendra clasica",
+    "precio": 12,
+    "descripcion": "look temporada",
+    "imagen": "assets/img/u5.jpg",
+    "categoria": "Cabello",
+    "subcategoria": "Color y Química (Tintes, Mechas, Alisados)"
+  },
+  {
+    "id": 6,
+    "titulo": "Uñas otoño",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u2.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+  {
+    "id": 7,
+    "titulo": "CUñas boda chic",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u3.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+
+  },
+  {
+    "id": 8,
+    "titulo": "Uñas glamour",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u4.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+   {
+    "id": 9,
+    "titulo": "Uñas almendra clasica",
+    "precio": 12,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u1.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+  {
+    "id": 10,
+    "titulo": "Uñas otoño",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u2.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+  {
+    "id": 11,
+    "titulo": "CUñas boda chic",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u3.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+
+  },
+  {
+    "id": 12,
+    "titulo": "Uñas glamour",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u4.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+   {
+    "id": 1,
+    "titulo": "Uñas almendra clasica",
+    "precio": 12,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u1.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+  {
+    "id": 2,
+    "titulo": "Uñas otoño",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u2.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+  {
+    "id": 3,
+    "titulo": "CUñas boda chic",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u3.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+
+  },
+  {
+    "id": 4,
+    "titulo": "Uñas glamour",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u4.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+ {
+    "id": 5,
+    "titulo": "Uñas almendra clasica",
+    "precio": 12,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u1.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+  {
+    "id": 6,
+    "titulo": "Uñas otoño",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u2.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+  {
+    "id": 7,
+    "titulo": "CUñas boda chic",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u3.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+
+  },
+  {
+    "id": 8,
+    "titulo": "Uñas glamour",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u4.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+   {
+    "id": 9,
+    "titulo": "Uñas almendra clasica",
+    "precio": 12,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u1.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+  {
+    "id": 10,
+    "titulo": "Uñas otoño",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u2.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  },
+  {
+    "id": 11,
+    "titulo": "CUñas boda chic",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u3.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+
+  },
+  {
+    "id": 12,
+    "titulo": "Uñas glamour",
+    "precio": 10,
+    "descripcion": "Camisa de tela algodon",
+    "imagen": "assets/img/u4.jpg",
+    "categoria": "Hombre",
+    "subcategoria": "Camisas"
+  }
+]
+
